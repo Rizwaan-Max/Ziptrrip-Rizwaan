@@ -1,0 +1,84 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-7a8b-9c0d-e1f2a3b4c5d6",
+    "title": "Design Premium Landing Page UI",
+    "description": "Create a glassmorphism landing page layout for ZipTrrip. Ensure it features smooth fade-in animations and dark/light modes.",
+    "priority": "high",
+    "category": "Work",
+    "dueDate": "2026-07-05T18:00:00.000Z",
+    "status": "completed",
+    "subtasks": [
+      {
+        "id": "s1",
+        "title": "Define standard HSL color palettes",
+        "completed": true
+      },
+      {
+        "id": "s2",
+        "title": "Design hero component with interactive mockups",
+        "completed": false
+      },
+      {
+        "id": "s3",
+        "title": "Prototype responsive navigation bar",
+        "completed": false
+      }
+    ],
+    "notes": "UseOutfit or Inter as primary fonts. Focus on premium aesthetics and layout animations.",
+    "createdAt": "2026-06-29T08:00:00.000Z",
+    "updatedAt": "2026-06-29T07:57:00.461Z"
+  },
+  {
+    "id": "f8be5c9c-2c3b-456e-b30a-45f5c89d5be1",
+    "title": "Buy groceries and meal prep",
+    "description": "Stock up on fresh ingredients for the week's high-protein meals.",
+    "priority": "medium",
+    "category": "Personal",
+    "dueDate": "2026-06-30T22:00:00.000Z",
+    "status": "pending",
+    "subtasks": [
+      {
+        "id": "s4",
+        "title": "Buy spinach, broccoli, and avocados",
+        "completed": false
+      },
+      {
+        "id": "s5",
+        "title": "Purchase chicken breast and salmon",
+        "completed": false
+      }
+    ],
+    "notes": "Prefer organic vegetables if available. Check if brown rice is in stock at home.",
+    "createdAt": "2026-06-29T09:15:00.000Z",
+    "updatedAt": "2026-06-29T09:15:00.000Z"
+  },
+  {
+    "id": "c7d8e9f0-1a2b-3c4d-5e6f-7a8b9c0d1e2f",
+    "title": "Complete morning gym routine",
+    "description": "Push workout: Chest, shoulders, and triceps focus.",
+    "priority": "low",
+    "category": "Health",
+    "dueDate": "2026-06-29T06:00:00.000Z",
+    "status": "completed",
+    "subtasks": [
+      {
+        "id": "s6",
+        "title": "Warm up with 10 mins dynamic stretching",
+        "completed": true
+      },
+      {
+        "id": "s7",
+        "title": "Incline dumbbell bench press 4x8",
+        "completed": true
+      },
+      {
+        "id": "s8",
+        "title": "Overhead triceps extensions 3x12",
+        "completed": true
+      }
+    ],
+    "notes": "Pushed weight slightly up on the final sets. Felt energized!",
+    "createdAt": "2026-06-29T05:00:00.000Z",
+    "updatedAt": "2026-06-29T06:30:00.000Z"
+  }
+]
